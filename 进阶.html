@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <title>Pop Girlies Fan Survey</title>
+    <style>
+        body {
+            text-align: center;
+            font-family: 'Arial', sans-serif;
+            background-color: #fdf6e3;
+            color: #333;
+        }
+        /* 给表单加一点简单的居中和宽度限制，看起来更精致 */
+        form {
+            display: inline-block;
+            text-align: left;
+            background: white;
+            padding: 30px;
+            border-radius: 15px;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+            max-width: 600px;
+        }
+        /* 给不同的表单区域加上边框，看起来更专业 */
+        fieldset {
+            border: 2px solid #ffb6c1;
+            border-radius: 10px;
+            margin-bottom: 20px;
+            padding: 20px;
+        }
+        legend {
+            color: #ff69b4;
+            font-weight: bold;
+            font-size: 1.2em;
+            padding: 0 10px;
+        }
+        input, select, textarea {
+            margin-top: 5px;
+            margin-bottom: 15px;
+        }
+    </style>
+</head>
+<body>
+    <h1>🎵 Western Pop Music Survey 🎵</h1>
+    <p>Tell us about your favorite pop girlies and albums!</p>
+    <br>
+
+    <form action="/action_page.php">
+
+        <fieldset>
+            <legend>Personal Info</legend>
+            
+            <label for="fname">First name:</label>
+            <input type="text" id="fname" name="fname" placeholder="e.g. Taylor"><br>
+
+            <label for="lname">Last name:</label>
+            <input type="text" id="lname" name="lname" placeholder="e.g. Swift"><br>
+
+            <label for="pword">Password (Secret!):</label>
+            <input type="password" id="pword" name="pword"><br>
+
+            <label for="email">Email:</label>
+            <input type="email" id="email" name="email" placeholder="you@example.com"><br>
+
+            <p style="margin-bottom: 5px;">Gender:</p>
+            <input type="radio" id="male" name="gender" value="male">
+            <label for="male">Male</label>
+            <input type="radio" id="female" name="gender" value="female" checked>
+            <label for="female">Female</label>
+            <input type="radio" id="other" name="gender" value="other">
+            <label for="other">Other</label>
+        </fieldset>
+
+        <fieldset>
+            <legend>Music Taste</legend>
+
+            <p style="margin-bottom: 5px;"><strong>The Best Albums in 2024:</strong> (Check all you like)</p>
+            <div style="text-align: left; display: inline-block;">
+                <input type="checkbox" id="album1" name="albums" value="eternal sunshine">
+                <label for="album1">☀️ eternal sunshine (Ariana Grande)</label><br>
+                
+                <input type="checkbox" id="album2" name="albums" value="brat">
+                <label for="album2">🟩 brat (Charli XCX)</label><br>
+                
+                <input type="checkbox" id="album3" name="albums" value="TTPD">
+                <label for="album3">📜 The Tortured Poets Department (Taylor Swift)</label><br>
+                
+                <input type="checkbox" id="album4" name="albums" value="HIT ME HARD AND SOFT">
+                <label for="album4">🌊 HIT ME HARD AND SOFT (Billie Eilish)</label><br>
+
+                <input type="checkbox" id="album5" name="albums" value="Short n Sweet">
+                <label for="album5">💋 Short n' Sweet (Sabrina Carpenter)</label><br>
+
+                <input type="checkbox" id="album6" name="albums" value="COWBOY CARTER">
+                <label for="album6">🐎 COWBOY CARTER (Beyoncé)</label>
+            </div>
+            <br><br>
+
+            <label for="singer"><strong>Choose your favorite Pop Queen:</strong></label><br>
+            <select id="singer" name="singer">
+                <option value="Ariana Grande">Ariana Grande</option>
+                <option value="Taylor Swift">Taylor Swift</option>
+                <option value="Beyoncé">Beyoncé</option>
+                <option value="Billie Eilish">Billie Eilish</option>
+                <option value="Lady Gaga">Lady Gaga</option>
+                <option value="Lana Del Rey">Lana Del Rey</option>
+                <option value="Dua Lipa">Dua Lipa</option>
+                <option value="Charli XCX">Charli XCX</option>
+                <option value="Adele">Adele</option>
+            </select>
+            <br>
+
+            <label for="fanlevel"><strong>How much do you love her? (1-10)</strong></label><br>
+            <input type="range" id="fanlevel" name="fanlevel" min="1" max="10" value="10">
+            <br><br>
+
+            <label for="comments"><strong>Comments on your favorite singer:</strong></label><br>
+            <textarea id="comments" name="comments" rows="5" cols="40" placeholder="She is the music industry..."></textarea>
+        </fieldset>
+
+        <fieldset>
+            <legend>Fun Settings</legend>
+            
+            <label for="favcolor">Select a theme color for her next album:</label> 
+            <input type="color" id="favcolor" name="favcolor" value="#ffb6c1">
+            <br>
+
+            <label for="datemin">When did you become a fan? (After 2000-01-01):</label> 
+            <input type="date" id="datemin" name="datemin" min="2000-01-01">
+            <br><br>
+
+            <button type="button" style="background-color: #ffb6c1; color: white; border: none; padding: 10px 20px; border-radius: 5px; cursor: pointer;" onclick="alert('gxyy')">☁️ 小棉花点一下</button>
+        </fieldset>
+
+        <div style="text-align: center;">
+            <input type="submit" value="✨ Submit My Taste" style="padding: 10px 20px; background-color: #333; color: white; border: none; border-radius: 5px; cursor: pointer;">
+            &nbsp;&nbsp;
+            <input type="reset" value="🗑️ Reset" style="padding: 10px 20px; background-color: #ccc; border: none; border-radius: 5px; cursor: pointer;">
+        </div>
+
+    </form>
+
+</body>
+</html>
